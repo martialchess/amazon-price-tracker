@@ -37,7 +37,7 @@ This project is an automated Amazon price tracker that monitors product prices a
 - Enhance anti-bot detection handling for more reliable scraping
 
 ## How to Run
-1. Clone the repository: 
+1. Clone the repository: https://github.com/martialchess/amazon-price-tracker.git
 2. Create and activate a virtual environment
 3. Install dependencies: `pip install -r requirements.txt`
 4. Add your credentials to `.env`
